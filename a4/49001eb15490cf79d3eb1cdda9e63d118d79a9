@@ -1,0 +1,64 @@
+integration-tx-api/src/test/java/org/apache/seata/integration/tx/api/fence/store/db/CommonFenceStoreDataBaseDAOTest.java
+  s_f0f1358c477610::t_d7056f5c939f84 47,196-235,237-238
+  s_f0f1358c477610::t_79980dc08d773a 236
+  s_f0f1358c477610::t_16e5b01eb97b85 239
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/initializer/db/ResourceIdInitializerTest.java
+  s_f0f1358c477610::t_d7056f5c939f84 154-161
+  s_f0f1358c477610::t_f203e9efdf774a 153
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/exec/InsertExecutorBehaviorTest.java
+  s_f0f1358c477610::t_d7056f5c939f84 30,133-149,166-179
+  s_f0f1358c477610::t_a8d5dd565606c2 150-165,180
+  s_f0f1358c477610::t_1f2024fec629b3 181
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/sql/struct/cache/OceanBaseTableMetaCacheBehaviorTest.java
+  s_f0f1358c477610::t_0b5a4b090b85c1 106,120-142
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/JdbcConnectionProxyBehaviorTest.java
+  s_f0f1358c477610::t_842f743792c70f 157-159,162-165
+  s_f0f1358c477610::t_18ce90f834a554 160-161
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/xa/ConnectionProxyXABehaviorTest.java
+  s_f0f1358c477610::t_842f743792c70f 28,183-193
+  s_f0f1358c477610::t_beded602a7ac15 194-195
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/DataSourceProxyTest.java
+  s_f0f1358c477610::t_842f743792c70f 120-121,124-127,139-143,159-162,207-208
+  s_f0f1358c477610::t_18ce90f834a554 122-123,131-135
+  s_f0f1358c477610::t_a8d5dd565606c2 28-29,128-130,136-137,183-201
+  s_f0f1358c477610::t_aaf2863893f711 202-206,209
+sqlparser/seata-sqlparser-druid/src/test/java/org/apache/seata/sqlparser/druid/oceanbase/OceanBaseInsertRecognizerTest.java
+  s_f0f1358c477610::t_d7056f5c939f84 21,23,25,28,49,62-73,78-81
+  s_f0f1358c477610::t_6ddf20596ff92e 22,74-77
+  s_f0f1358c477610::t_d936deff67740b 82
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/xa/DataSourceProxyXANativeTest.java
+  s_f0f1358c477610::t_18ce90f834a554 57,70
+  s_f0f1358c477610::t_a8d5dd565606c2 68-69
+  s_f0f1358c477610::t_0b5a4b090b85c1 20,22,98-99,109-138
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/util/JdbcUtilsTest.java
+  s_f0f1358c477610::t_0b5a4b090b85c1 149-157,209-223,227
+  s_f0f1358c477610::t_1784b55ed7721e 224-226
+  s_f0f1358c477610::t_df63b237d98901 228
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/util/XAUtilsTest.java
+  s_f0f1358c477610::t_18ce90f834a554 149
+  s_f0f1358c477610::t_0b5a4b090b85c1 117-144,146-148,156-159,221-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a449001eb15490cf79d3eb1cdda9e63d118d79a9",
+  "prompts": {},
+  "sessions": {
+    "s_f0f1358c477610": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15d46-1ad9-78c2-ab23-dd1d29b9c0bd",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b5a4b090b85c1": 34,
+    "t_18ce90f834a554": 34,
+    "t_6ddf20596ff92e": 34,
+    "t_842f743792c70f": 34,
+    "t_a8d5dd565606c2": 34,
+    "t_d7056f5c939f84": 34
+  }
+}
