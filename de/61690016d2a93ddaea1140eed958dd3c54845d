@@ -1,0 +1,49 @@
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/initializer/db/ResourceIdInitializerTest.java
+  s_f0f1358c477610::t_4f871f98740ec7 145,150,159
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/util/JdbcUtils.java
+  s_f0f1358c477610::t_4b768112cce385 118-119,129-132,136-163
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/util/JdbcUtilsTest.java
+  s_f0f1358c477610::t_9a9b24ca53474a 166-178,243
+  s_f0f1358c477610::t_bf04edd1e77f0e 135-146,161
+  s_f0f1358c477610::t_63fa749450b1e1 165
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/initializer/db/OceanBaseResourceIdInitializer.java
+  s_f0f1358c477610::t_bc694c01d25406 35-36
+  s_f0f1358c477610::t_4b768112cce385 22
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/xa/DataSourceProxyXANative.java
+  s_f0f1358c477610::t_4b768112cce385 54,63,80-85
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/DataSourceProxy.java
+  s_f0f1358c477610::t_4b768112cce385 115-118
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/xa/DataSourceProxyXANativeTest.java
+  s_f0f1358c477610::t_9a9b24ca53474a 189,193,209
+  s_f0f1358c477610::t_3c452668b2ad55 104,140-188,190-192,194-208,211
+  s_f0f1358c477610::t_de655024550009 210
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/DataSourceProxyTest.java
+  s_f0f1358c477610::t_bc694c01d25406 103,107
+  s_f0f1358c477610::t_eaf36ab3c9cf9b 111-140,317
+  s_f0f1358c477610::t_81fddd3b665899 108-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "de61690016d2a93ddaea1140eed958dd3c54845d",
+  "prompts": {},
+  "sessions": {
+    "s_f0f1358c477610": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15d46-1ad9-78c2-ab23-dd1d29b9c0bd",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3c452668b2ad55": 39,
+    "t_4b768112cce385": 39,
+    "t_4f871f98740ec7": 39,
+    "t_9a9b24ca53474a": 39,
+    "t_bc694c01d25406": 39,
+    "t_bf04edd1e77f0e": 39,
+    "t_eaf36ab3c9cf9b": 39
+  }
+}
