@@ -1,0 +1,25 @@
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/util/JdbcUtilsTest.java
+  s_f0f1358c477610::t_127015ac7f5a35 180-184,186-187
+  s_f0f1358c477610::t_01aa796b10534d 185
+  s_f0f1358c477610::t_21e961d653ed80 179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "43eecdf90586a4c3fd1ee44c7723d78c3044a5fc",
+  "prompts": {},
+  "sessions": {
+    "s_f0f1358c477610": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15d46-1ad9-78c2-ab23-dd1d29b9c0bd",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01aa796b10534d": 44,
+    "t_127015ac7f5a35": 44
+  }
+}
