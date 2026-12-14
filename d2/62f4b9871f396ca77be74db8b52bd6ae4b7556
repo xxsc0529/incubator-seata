@@ -1,0 +1,23 @@
+changes/en-us/2.x.md
+  s_f0f1358c477610::t_d512e4f6b0d81b 30
+changes/zh-cn/2.x.md
+  s_f0f1358c477610::t_379c47867cade6 30
+distribution/release-seata.xml
+  s_f0f1358c477610::t_c4579aa80a84ae 139,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d262f4b9871f396ca77be74db8b52bd6ae4b7556",
+  "prompts": {},
+  "sessions": {
+    "s_f0f1358c477610": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15d46-1ad9-78c2-ab23-dd1d29b9c0bd",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  }
+}
