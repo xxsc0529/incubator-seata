@@ -1,0 +1,55 @@
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/sql/struct/cache/OceanBaseTableMetaCache.java
+  s_f0f1358c477610::t_25d427ef5f4756 42
+  s_f0f1358c477610::t_c492d787d8793a 29,43-60
+  s_f0f1358c477610::t_e77662c61ab875 61
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/exec/OceanBaseSchemaIdentityTest.java
+  s_f0f1358c477610::t_e6d887b2ab4771 1-77
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/util/JdbcUtils.java
+  s_f0f1358c477610::t_c492d787d8793a 128-135,137,141-143,146,168-183
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/sql/struct/cache/AbstractTableMetaCache.java
+  s_f0f1358c477610::t_c492d787d8793a 68-76,79,81,103-107,113-114,119-128
+  s_f0f1358c477610::t_b7c4c3a5c505bf 129-130
+changes/zh-cn/2.x.md
+  s_f0f1358c477610::t_38db20b4c269e0 23-24,193
+rm-datasource/src/main/java/org/apache/seata/rm/datasource/exec/BaseTransactionalExecutor.java
+  s_f0f1358c477610::t_25d427ef5f4756 525-527
+  s_f0f1358c477610::t_3193b03ffa2001 43,51,451,490-498,508-524,528-530
+  s_f0f1358c477610::t_eea934a0682a03 531
+changes/en-us/2.x.md
+  s_f0f1358c477610::t_38db20b4c269e0 23-24,195
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/util/JdbcUtilsTest.java
+  s_f0f1358c477610::t_940c539bf47bdc 160-162,170,183-194,268-284
+  s_f0f1358c477610::t_25d427ef5f4756 158-159,172,174,176-178
+  s_f0f1358c477610::t_ee01eabe5a7c24 285-287
+rm-datasource/src/test/java/org/apache/seata/rm/datasource/sql/struct/cache/OceanBaseTableMetaCacheBehaviorTest.java
+  s_f0f1358c477610::t_25d427ef5f4756 215
+  s_f0f1358c477610::t_940c539bf47bdc 29,179-214,216-251
+  s_f0f1358c477610::t_68269e19cd940b 252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9bb036f0db7eb644beccbae2341059cba7b1fdc5",
+  "prompts": {},
+  "sessions": {
+    "s_f0f1358c477610": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15d46-1ad9-78c2-ab23-dd1d29b9c0bd",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_25d427ef5f4756": 48,
+    "t_3193b03ffa2001": 48,
+    "t_38db20b4c269e0": 48,
+    "t_83894b0cfeda25": 48,
+    "t_8ff1e6e7a1820c": 48,
+    "t_940c539bf47bdc": 48,
+    "t_bb01c337c57402": 48,
+    "t_c492d787d8793a": 48,
+    "t_e6d887b2ab4771": 48
+  }
+}
